@@ -1,0 +1,20 @@
+{
+  "name": "mecha-idle-game",
+  "version": "1.0.0",
+  "description": "An incremental game where players manage and upgrade mechas.",
+  "main": "src/main.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "watch": "tsc -w"
+  },
+  "dependencies": {
+    "typescript": "^4.5.4"
+  },
+  "devDependencies": {
+    "ts-node": "^10.4.0",
+    "nodemon": "^2.0.15"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
